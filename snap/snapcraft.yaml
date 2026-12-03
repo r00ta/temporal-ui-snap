@@ -1,5 +1,5 @@
 name: temporal-ui
-version: '2.58.1'
+version: 'null'
 summary: Temporal UI 
 description: |
   Temporal UI as a snap.
@@ -22,8 +22,8 @@ apps:
 parts:
   temporal:
     plugin: nil
-    source: https://github.com/temporalio/ui-server/releases/download/v2.58.1/ui-server_2.58.1_linux_amd64.tar.gz
-    source-checksum: sha256/d5a3985e54d2a0baffabd9a22a3de1650e4ebc74810710caeb47579a6f9e6875
+    source: https://github.com/temporalio/ui-server/releases/download/vnull/ui-server_null_linux_amd64.tar.gz
+    source-checksum: sha256/
     override-pull: |
       set -eux
       craftctl default
